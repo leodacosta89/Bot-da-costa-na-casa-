@@ -1,19 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aposte e Ganhe</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
 
-{
-  "name": "crashbot",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
-  "dependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-react": "^4.0.0",
-    "vite": "^5.0.0"
-  }
-}
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body { background: #f5f5f5; color: #333; line-height: 1.6; }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.6);
+    }
+    header h1, header p, header a { position: relative; z-index: 2; }
+    header h1 { font-size: 2.8rem; font-weight: 700; margin-bottom: 20px; }
+    header p { font-size: 1.2rem; margin-bottom: 30px; }
+    header a {
+      background: #ffcc00;
+      color: #000;
+      text-decoration: none;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 1.2rem;
+      transition: all 0.3s ease;
+    }
+    header a:hover { background: #ffd633; transform: scale(1.05); }
+
+    section { padding: 60px 20px; max-width: 1100px; margin: auto; text-align: center; }
+
+    section h2 { font-size: 2rem; margin-bottom: 40px; font-weight: 700; color: #1e90ff; }
+
+    .beneficios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .beneficio {
+      background: white;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .beneficio:hover { transform: translateY(-8px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+    .beneficio h3 { color: #0066cc; margin-bottom: 15px; }
+
+    .cta-final {
+      background: url('https://images.unsplash.com/photo-1600185365524-1890d5e6f1a4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+      padding: 80px 20px;
+      color: white;
+      border-radius: 16px;
+      margin-top: 40px;
+      position: relative;
+    }
+    .cta-final::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.6);
+      border-radius: 16px;
+    }
+    .cta-final h2, .cta-final p, .cta-final a { position: relative; z-index: 2; }
+    .cta-final h2 { font-size: 2.2rem; margin-bottom: 20px; }
+    .cta-final p { font-size: 1.2rem; margin-bottom: 25px; }
+    .cta-final a {
+      background: #ffcc00;
+      color: #000;
+      padding: 15px 35px;
+      border-radius: 30px;
+      font-weight: bold;
+      font-size: 1.2rem;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+    .cta-final a:hover { background: #ffd633; transform: scale(1.08); }
+
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🔥 Ganhe até 100% de bônus no 1º depósito!</h1>
+    <p>Cadastre-se agora e aposte nos seus esportes favoritos.</p>
+    <a href="SEU-LINK-DE-CADASTRO">👉 Quero me Inscrever Agora</a>
+  </header>
+
+  <section>
+    <h2>Por que apostar conosco?</h2>
+    <div class="beneficios">
+      <div class="beneficio">
+        <h3>✅ Bônus Exclusivos</h3>
+        <p>Dobre seu depósito inicial e comece com vantagem.</p>
+      </div>
+      <div class="beneficio">
+        <h3>✅ Variedade de Jogos</h3>
+        <p>Aposte em futebol, basquete, cassino e muito mais.</p>
+      </div>
+      <div class="beneficio">
+        <h3>✅ Saques Rápidos</h3>
+        <p>Receba seus ganhos de forma fácil e segura.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <h2>⏳ Oferta por tempo limitado!</h2>
+    <p>Cadastre-se hoje e garanta seu bônus exclusivo.</p>
+    <a href="SEU-LINK-DE-CADASTRO">➡️ Criar Minha Conta Agora</a>
+  </sectionhttps://kwanzabet.ao/affiliates/?btag=2531971
+
+  <footer>
+    <p>⚠️ Aposte com responsabilidade. Permitido apenas para maiores de 18 anos.</p>
+  </footer>
+
+</body>
+</html>
